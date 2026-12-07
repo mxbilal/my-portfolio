@@ -9,12 +9,12 @@ module.exports = {
         lg: "1080px",
       },
       colors: {
-        mainBg: "#082B5D",
-        primaryText: "#CCD6F6",
-        secondaryText: "#8892B0",
+        mainBg: "#0A0A0B",
+        primaryText: "#EDEDEF",
+        secondaryText: "#9A9AA3",
         themeBlue: "#4CC2DF",
         accentOrange: "#F59E0B",
-        accentInk: "#0A192F",
+        accentInk: "#0A0A0B",
       },
       fontFamily: {
         fontHeading: "Poppins, sans-serif",
@@ -33,8 +33,8 @@ module.exports = {
       },
       boxShadow: {
         buttonShadow: "3px 3px 0 0 #64FFDA",
-        aboutShadow: "0 10px 30px -15px rgba(2,12,27,0.7)",
-        bigShadow: "0 20px 30px -15px rgba(2,12,27,0.7);",
+        aboutShadow: "0 10px 30px -15px rgba(0,0,0,0.7)",
+        bigShadow: "0 20px 30px -15px rgba(0,0,0,0.7);",
       },
       dropShadow: {
         buttonShadow: "3px 3px 0 #64FFDA",
@@ -59,7 +59,7 @@ module.exports = {
         },
         socialFocus: {
           "0%, 100%": {
-            color: "#8892B0",
+            color: "#9A9AA3",
             transform: "translateY(0) scale(1)",
             filter: "drop-shadow(0 0 0 transparent)",
           },

@@ -19,9 +19,9 @@ const Experience = () => {
         <span className="relative -bottom-1 text-themeBlue font-mono text-smallSize font-semibold mr-[10px]">
           03.
         </span>
-        <h2 className="text-sectionHeading">Where I've Worked</h2>
-        <div className="block sm:hidden w-full h-[1px] bg-blue-400/20 relative top-[5px] ml-[10px]"></div>
-        <div className="hidden sm:block w-full md:w-[200px] lg:w-[300px] h-[1px] bg-blue-400/20 relative top-[5px] ml-[20px]"></div>
+        <h2 className="text-sectionHeading">Where I’ve Worked</h2>
+        <div className="block sm:hidden w-full h-[1px] bg-white/10 relative top-[5px] ml-[10px]"></div>
+        <div className="hidden sm:block w-full md:w-[200px] lg:w-[300px] h-[1px] bg-white/10 relative top-[5px] ml-[20px]"></div>
       </div>
 
       <div className="flex flex-col sm:flex-row gap-6 sm:gap-0">
@@ -40,7 +40,7 @@ const Experience = () => {
               className={`font-mono text-sm text-left whitespace-nowrap px-5 py-3 border-b-2 sm:border-b-0 sm:border-l-2 transition-all duration-200 ${
                 active === idx
                   ? "text-themeBlue border-themeBlue bg-themeBlue/10"
-                  : "text-secondaryText border-blue-400/20 hover:bg-themeBlue/5 hover:text-themeBlue"
+                  : "text-secondaryText border-white/10 hover:bg-themeBlue/5 hover:text-themeBlue"
               }`}
             >
               {item.company.split(" ")[0]}

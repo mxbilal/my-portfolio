@@ -15,14 +15,14 @@ const Contact = () => {
         <span className="text-base relative bottom-0 -mb-[3px] mr-[5px] sm:mr-[10px] sm:mb-0">
           05.
         </span>
-        Whats's Next?
+        What’s Next?
       </h2>
       <h2 className="font-fontHeading text-primaryText text-clamp3 mb-[10px] font-semibold leading-[1.1]">
         Get In Touch
       </h2>
       <p className="font-sans text-secondaryText text-lg leading-[1.5] tracking-wide">
-        I'm open to full stack roles and product collaborations. Whether you
-        have a role, a project, or just want to connect — my inbox is open.
+        I’m open to full stack roles and product collaborations. Whether you
+        have a role, a project, or just want to connect, my inbox is open.
         <br />
         Type <code className="bg-slate-800 px-1 rounded">npx mxbilal0</code> in
         your terminal with node installed.

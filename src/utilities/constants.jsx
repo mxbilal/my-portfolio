@@ -1,9 +1,15 @@
 import { LuLinkedin, LuGithub } from "react-icons/lu";
 import { SiCodewars } from "react-icons/si";
-import lyca from "../assets/engagement.png";
-import plexaar from "../assets/plex.jpg";
-import traderos from "../assets/traderos.png";
-import eventooz from "../assets/eventooz.png";
+import lyca1 from "../assets/lyca1.webp";
+import lyca2 from "../assets/lyca2.webp";
+import lyca3 from "../assets/lyca3.webp";
+import lycaEngagement from "../assets/engagement.webp";
+import plexaar from "../assets/plex.webp";
+import traderos1 from "../assets/traderos1.webp";
+import traderos2 from "../assets/traderos2.webp";
+import traderos3 from "../assets/traderos3.webp";
+import traderos4 from "../assets/traderos4.webp";
+import eventooz from "../assets/eventooz.webp";
 
 export const navLinks = [
   {
@@ -34,117 +40,124 @@ export const skills = [
   "Node.js / NestJS",
   "Express.js",
   "GraphQL",
+  "PostgreSQL / Supabase",
   "MongoDB",
   "Redux / RTK Query",
   "Tailwind / MUI",
-  "AWS / GCP / Vercel",
+  "AWS / Docker / Vercel",
 ];
 
 export const social_links = [
   {
     url: "https://github.com/mxbilal/",
     icon: <LuGithub className="w-[22px] h-[22px]" />,
-    name: "Github",
+    name: "GitHub",
   },
   {
     url: "https://www.linkedin.com/in/mxbilal0/",
     icon: <LuLinkedin className="w-[22px] h-[22px]" />,
-    name: "Linkedin",
+    name: "LinkedIn",
   },
   {
     url: "https://www.codewars.com/users/bilalCode/",
     icon: <SiCodewars className="w-[22px] h-[22px]" />,
-    name: "CodeWar",
+    name: "Codewars",
   },
 ];
 
 export const experience = [
   {
+    company: "TraderOS",
+    role: "Software Engineer (Contract)",
+    location: "Remote · AI-native trading platform",
+    period: "Jan 2025 – Dec 2026",
+    points: [
+      "Owned frontend delivery in React, TypeScript, RTK Query and Tailwind: strategy builder, backtest and agent harness, trade journal and market intelligence dashboards.",
+      "Shipped features across the stack with the backend team, on NestJS API endpoints and the Supabase and PostgreSQL data layer.",
+      "Integrated real-time market data (Polygon.io, Databento) over WebSockets, and Stripe subscription billing with webhooks for tiered, role-based access.",
+      "Worked closely with design on pixel-accurate UI, shipping dozens of reviewed PRs through a fast CI/CD release pipeline.",
+    ],
+  },
+  {
     company: "Irtiqa Business Solutions",
     role: "Full Stack Developer",
     location: "Remote, Saudi Arabia",
-    period: "Sep 2023 — Present",
+    period: "Sep 2023 – Present",
     points: [
-      "Built REST APIs with NestJS and MongoDB for production SaaS products.",
-      "Designed SSO flows in React to streamline authentication across apps.",
-      "Shipped micro-frontend and microservices architecture for scalability.",
-      "Deployed and operated apps on AWS and Vercel.",
+      "Built and deployed a microservices backend with NestJS and MongoDB, cutting API response times by about 30% through query tuning and splitting services.",
+      "Built SSO with JWT and role-based access control, securing access across 3 enterprise client environments.",
+      "Set up a micro-frontend architecture with Module Federation so 4+ frontend teams could deploy independently.",
+      "Ran the full stack on AWS (EC2, S3) and Vercel at 99.9% uptime in production.",
     ],
   },
   {
     company: "Xint Solutions",
     role: "Frontend Developer",
     location: "Lahore, Pakistan",
-    period: "Mar 2023 — Aug 2023",
+    period: "Mar 2023 – Aug 2023",
     points: [
-      "Built feature-rich web apps with React, Next.js, and Node.",
-      "Wrote clean, maintainable code following industry standards.",
-      "Integrated Google Maps for real-time location tracking.",
+      "Delivered responsive React and Next.js apps used by 1,000+ people.",
+      "Integrated the Google Maps API for real-time location tracking in a service booking platform.",
+      "Maintained the production codebase: hotfixes, code reviews and deployment pipelines.",
     ],
   },
   {
     company: "Selteq IT Solutions",
     role: "Full Stack Developer",
     location: "Islamabad, Pakistan",
-    period: "Mar 2021 — Mar 2023",
+    period: "Mar 2021 – Mar 2023",
     points: [
-      "Developed booking REST APIs with Node.js.",
-      "Built the admin site for managing customers and providers.",
-      "Shipped reusable UI components and performance-focused frontend work.",
+      "Built RESTful booking APIs in Node.js for scheduling, availability and provider management.",
+      "Built an admin dashboard from scratch that staff use to manage 500+ customers and service providers.",
+      "Added reCAPTCHA and ACL-based authorization, cutting spam submissions and tightening access.",
+      "Created 20+ reusable React components used across projects, cutting UI build time by about 25%.",
     ],
   },
 ];
 
 export const education = {
-  school: "COMSATS University",
+  school: "COMSATS University Islamabad",
   degree: "Bachelor of Science in Computer Science",
   location: "Islamabad, Pakistan",
-  period: "Sep 2017 — Jul 2021",
+  period: "Sep 2017 – Jul 2021",
 };
 
 export const mainProjects = [
   {
     title: "TraderOS",
     description:
-      "AI trading workspace for chat-driven research, market reports, a TradingView extension, and journal workflows. Primary frontend engineer on the product, with NestJS billing and auth surfaces.",
-    tags: ["React", "TypeScript", "Vite", "FastAPI", "NestJS", "Supabase"],
+      "An AI trading workspace for chat-driven research, market intelligence, backtesting and a trade journal. I owned frontend delivery and worked with the backend team on NestJS, Supabase and Stripe billing.",
+    tags: ["React", "TypeScript", "RTK Query", "Tailwind", "NestJS", "Supabase"],
     github: "",
     demo: "https://beta.traderos.ai",
-    image: traderos,
-  },
-  {
-    title: "Eventooz",
-    description:
-      "Event discovery and ticketing for India — registrations, Razorpay checkout, QR passes, and organizer check-in. Built the attendee/organizer web app, NestJS API, and AWS deployment.",
-    tags: [
-      "Next.js",
-      "TypeScript",
-      "NestJS",
-      "Supabase",
-      "Razorpay",
-      "AWS",
-    ],
-    github: "",
-    demo: "https://eventooz.com",
-    image: eventooz,
-  },
-  {
-    title: "Plexaar CRM & Expert Services",
-    description:
-      "A CRM with VoIP built in. Businesses sign up, manage clients and staff, book meetings, and run expert service flows. Built booking APIs, staff management, and a Storybook UI library.",
-    tags: ["React", "MUI", "Storybook", "Node.js", "MongoDB", "Redux"],
-    github: "",
-    demo: "https://plexaar.com/",
-    image: plexaar,
+    images: [traderos1, traderos2, traderos3, traderos4],
   },
   {
     title: "LYCA Audit Tool",
     description:
-      "Enterprise audit software for creating clients, running audits, and managing auditor assignments. NestJS APIs on the backend with React and RTK Query on the frontend.",
+      "Enterprise audit software for onboarding clients, running audits and assigning auditors. NestJS APIs with a multi-tenant service layer, and a React and RTK Query frontend.",
     tags: ["TypeScript", "React", "NestJS", "MongoDB", "Redux", "RTK Query"],
     github: "",
     demo: "https://devapp-sso.lyca.sa/",
-    image: lyca,
+    images: [lyca1, lyca2, lyca3, lycaEngagement],
+  },
+  {
+    title: "Plexaar CRM & Expert Services",
+    description:
+      "A CRM with VoIP built in. Businesses sign up, manage clients and staff, book meetings and run expert service flows. I built the booking APIs, staff management and a Storybook component library.",
+    tags: ["React", "MUI", "Storybook", "Node.js", "MongoDB", "Redux"],
+    github: "",
+    demo: "https://plexaar.com/",
+    images: [plexaar],
+  },
+  {
+    title: "Eventooz",
+    description:
+      "Event discovery and ticketing for India, with registrations, Razorpay checkout, QR passes and organizer check-in. I built the attendee and organizer web app, the NestJS API and the AWS deployment.",
+    tags: ["Next.js", "TypeScript", "NestJS", "Supabase", "Razorpay", "AWS"],
+    github: "",
+    demo: "https://eventooz.com",
+    images: [eventooz],
   },
 ];
 
@@ -152,23 +165,15 @@ export const otherProjects = [
   {
     title: "Haq",
     description:
-      "Source-first explorer for Pakistan's Constitution — Article browse/search, English/Urdu layouts, and cited Ask Haq answers. Next.js frontend with a NestJS + Supabase API.",
+      "A source-first explorer for Pakistan's Constitution. Browse and search articles in English and Urdu, and ask questions that come back with cited answers. Next.js frontend with a NestJS and Supabase API.",
     tags: ["Next.js", "NestJS", "Supabase", "TypeScript", "Tailwind"],
-    github: "https://github.com/mxbilal/haq-frontend",
-    demo: "",
-  },
-  {
-    title: "Traddoo Trading App",
-    description:
-      "Prop trading firm UI with GraphQL integration, charts, and multi-platform trading flows. Built the user-facing React interface and API integrations.",
-    tags: ["Next.js", "MUI", "Tailwind", "Chart.js", "GraphQL"],
-    github: "https://github.com/mxbilal/Trado_User_UI",
-    demo: "https://trado-user-ui.vercel.app/",
+    github: "",
+    demo: "https://haq-apna.vercel.app/",
   },
   {
     title: "Github Profile Previewer",
     description:
-      "Fetches GitHub data via API and presents a clean showcase of repositories. Built with HTML, CSS, and JavaScript DOM.",
+      "Looks up any GitHub user through the GitHub API and shows their profile and repositories in a clean layout. Built with HTML, CSS and JavaScript.",
     tags: ["HTML", "CSS", "JavaScript", "Github API"],
     github: "https://github.com/mxbilal/github-profile-search",
     demo: "https://github-profile-search-eight.vercel.app/",

@@ -35,7 +35,7 @@ const Header = () => {
           >
             <img
               src={Logo}
-              alt="TD"
+              alt="Muhammad Bilal logo"
               className="w-full h-full transition-all hover:drop-shadow-buttonShadow"
             />
           </motion.div>

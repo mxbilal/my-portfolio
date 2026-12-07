@@ -1,4 +1,4 @@
-import about from "../../assets/pic2.jpg";
+import about from "../../assets/pic2.webp";
 import { education, skills } from "../../utilities/constants";
 import { motion } from "framer-motion";
 
@@ -13,12 +13,12 @@ const About = () => {
       viewport={{ once: true }}
     >
       <div className="flex items-center justify-end relative mt-[10px] mb-[40px] mx-0 w-full whitespace-nowrap text-sectionHeading text-primaryText font-bold">
-        <div className="hidden md:block w-full md:w-[200px] lg:w-[300px] h-[1px] bg-blue-400/20 relative top-[5px] mr-[20px] "></div>
+        <div className="hidden md:block w-full md:w-[200px] lg:w-[300px] h-[1px] bg-white/10 relative top-[5px] mr-[20px] "></div>
         <span className="relative -bottom-1 text-themeBlue font-mono text-smallSize font-semibold mr-[10px]">
           02.
         </span>
         <h2 className="text-sectionHeading">About me</h2>
-        <div className="block md:hidden w-full h-[1px] bg-blue-400/20 relative top-[5px] ml-[10px] "></div>
+        <div className="block md:hidden w-full h-[1px] bg-white/10 relative top-[5px] ml-[10px] "></div>
       </div>
       <div className="flex justify-center lg:justify-between place-items-start gap-10 flex-wrap-reverse md:flex-nowrap">
         <div className="group w-full max-w-[300px] relative h-[340px]">
@@ -36,21 +36,23 @@ const About = () => {
         </div>
         <div className="text-secondaryText font-fontParagraph text-base md:text-justify w-full md:max-w-[350px] lg:max-w-[500px]">
           <p className="mb-3">
-            A full stack developer with 5+ years building CRMs, audit tools, and
-            SaaS products. Comfortable across{" "}
+            A full-stack software engineer with 5+ years building CRMs, audit
+            tools, SaaS products and, most recently, an AI-native trading
+            platform. Comfortable across{" "}
             <span className="text-themeBlue">React</span>,{" "}
             <span className="text-themeBlue">Next.js</span>,{" "}
             <span className="text-themeBlue">NestJS</span>,{" "}
             <span className="text-themeBlue">Node</span>,{" "}
             <span className="text-themeBlue">MongoDB</span>, and{" "}
-            <span className="text-themeBlue">TypeScript</span> — from UI to API
+            <span className="text-themeBlue">TypeScript</span>, from UI to API
             to deploy.
           </p>
           <p className="mb-3">
-            Currently shipping production apps at Irtiqa Business Solutions:
-            REST APIs, SSO, micro-frontends, and cloud deployments on AWS and
-            Vercel. Previously built booking systems, admin platforms, and
-            client-facing products at Selteq and Xint.
+            At TraderOS I owned frontend delivery for an AI trading workspace
+            and worked across the stack with NestJS, Supabase and Stripe. At
+            Irtiqa Business Solutions I build NestJS microservices, SSO and
+            micro-frontends on AWS and Vercel. Before that I built booking
+            systems and admin platforms at Selteq and Xint.
           </p>
           <p className="mb-3">
             {education.degree} from {education.school} ({education.period}). I

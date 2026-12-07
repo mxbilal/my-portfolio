@@ -1,13 +1,15 @@
 import { FiExternalLink, FiGithub } from "react-icons/fi";
 import { motion } from "framer-motion";
+import { useEffect, useState } from "react";
 
 const MainProjectCard = ({
-  project: { title, description, tags, demo, github, image },
+  project: { title, description, tags, demo, github, image, images },
   idx,
   length,
 }) => {
   const hasDemo = Boolean(demo);
   const hasGithub = Boolean(github);
+  const slides = images?.length ? images : image ? [image] : [];
 
   return (
     <motion.li
@@ -15,7 +17,7 @@ const MainProjectCard = ({
       transition={{ delay: 0.2, duration: 0.5 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      className={`relative grid gap-[10px] grid-cols-12 items-center ${
+      className={`group/card relative grid gap-[10px] grid-cols-12 items-center ${
         idx !== length - 1 ? "mb-[70px] md:mb-[100px]" : ""
       } transition-all duration-200 shadow-aboutShadow md:shadow-none`}
     >
@@ -43,7 +45,7 @@ const MainProjectCard = ({
           )}
         </h3>
 
-        <div className="shadow-none md:shadow-aboutShadow transition-all duration-200 relative z-[2] py-[20px] md:p-[25px] rounded text-secondaryText text-base bg-transparent md:bg-[#112240] font-fontParagraph md:hover:shadow-bigShadow">
+        <div className="shadow-none md:shadow-aboutShadow transition-all duration-200 relative z-[2] py-[20px] md:p-[25px] rounded text-secondaryText text-base bg-transparent md:bg-[#141416] font-fontParagraph md:hover:shadow-bigShadow">
           <p>{description}</p>
         </div>
 
@@ -111,11 +113,11 @@ const MainProjectCard = ({
             rel="noopener noreferrer"
             className="h-full block"
           >
-            <ProjectThumb title={title} image={image} />
+            <ProjectThumb title={title} slides={slides} />
           </a>
         ) : (
           <div className="h-full">
-            <ProjectThumb title={title} image={image} />
+            <ProjectThumb title={title} slides={slides} />
           </div>
         )}
       </div>
@@ -123,24 +125,64 @@ const MainProjectCard = ({
   );
 };
 
-const ProjectThumb = ({ title, image }) => (
-  <div className="group w-full relative max-w-[700px] h-full">
-    <div className="block relative w-full bg-themeBlue shadow-aboutShadow rounded-lg transition-all duration-500 mix-blend-screen group-hover:mix-blend-normal h-full z-[3]">
-      {image ? (
-        <img
-          className="w-auto md:w-full h-full min-h-[400px] bg-no-repeat rounded-lg relative object-cover transition-all duration-500 mix-blend-multiply grayscale contrast-[70%] brightness-50 md:brightness-95 group-hover:mix-blend-normal group-hover:filter-none opacity-85 md:opacity-100 z-[4]"
-          src={image}
-          alt={`${title} preview`}
-        />
-      ) : (
-        <div className="w-full min-h-[400px] h-full rounded-lg flex items-center justify-center bg-gradient-to-br from-[#0a3a6b] to-themeBlue/40 mix-blend-multiply group-hover:mix-blend-normal transition-all duration-500">
-          <span className="font-fontHeading font-bold text-6xl text-primaryText/90 z-[4]">
-            {title.charAt(0)}
-          </span>
-        </div>
-      )}
+// Auto-advancing screenshot carousel with the original duotone tint, which
+// clears when the whole project row is hovered (group/card).
+const SLIDE_MS = 3500;
+
+const ProjectThumb = ({ title, slides }) => {
+  const [active, setActive] = useState(0);
+  const count = slides.length;
+
+  useEffect(() => {
+    if (count < 2) return undefined;
+    const id = setInterval(() => setActive((i) => (i + 1) % count), SLIDE_MS);
+    return () => clearInterval(id);
+  }, [count]);
+
+  return (
+    <div className="w-full relative max-w-[700px] h-full">
+      <div className="relative w-full h-full min-h-[400px] overflow-hidden rounded-lg shadow-aboutShadow bg-themeBlue mix-blend-screen transition-all duration-500 group-hover/card:mix-blend-normal">
+        {count ? (
+          slides.map((src, i) => (
+            <img
+              key={src}
+              src={src}
+              alt={`${title} screenshot ${i + 1}`}
+              loading="lazy"
+              className={`absolute inset-0 w-full h-full object-cover object-left-top transition-all duration-700 mix-blend-multiply grayscale contrast-[70%] brightness-50 md:brightness-95 group-hover/card:mix-blend-normal group-hover/card:filter-none ${
+                i === active ? "opacity-100" : "opacity-0"
+              }`}
+            />
+          ))
+        ) : (
+          <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-[#1c1c1f] to-themeBlue/40">
+            <span className="font-fontHeading font-bold text-6xl text-primaryText/90">
+              {title.charAt(0)}
+            </span>
+          </div>
+        )}
+
+        {count > 1 && (
+          <div className="absolute bottom-3 left-1/2 z-[3] flex -translate-x-1/2 gap-2">
+            {slides.map((src, i) => (
+              <button
+                key={src}
+                type="button"
+                aria-label={`Show ${title} screenshot ${i + 1}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  setActive(i);
+                }}
+                className={`h-1.5 rounded-full transition-all duration-300 ${
+                  i === active ? "w-5 bg-themeBlue" : "w-1.5 bg-white/50 hover:bg-white/80"
+                }`}
+              />
+            ))}
+          </div>
+        )}
+      </div>
     </div>
-  </div>
-);
+  );
+};
 
 export default MainProjectCard;

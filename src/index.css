@@ -26,13 +26,13 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0A192F;
+  background: #0A0A0B;
 }
 
 ::-webkit-scrollbar-thumb {
-  border: 3px solid #0A192F;
+  border: 3px solid #0A0A0B;
   border-radius: 10px;
-  background-color: #495670;
+  background-color: #3A3A40;
 }
 
 @tailwind base;

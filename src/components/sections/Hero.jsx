@@ -1,4 +1,4 @@
-import Profile from "../../assets/pic.jpg";
+import Profile from "../../assets/pic.webp";
 import ButtonLink from "../shared/ButtonLink";
 import { motion } from "framer-motion";
 
@@ -38,7 +38,7 @@ const Hero = () => {
             viewport={{ once: true }}
             className="text-center lg:text-left text-clamp2 text-secondaryText font-bold font-fontHeading"
           >
-            Full Stack Developer
+            Full-Stack Software Engineer
           </motion.h3>
           <motion.p
             initial={{ opacity: 0, y: 15 }}
@@ -47,11 +47,12 @@ const Hero = () => {
             viewport={{ once: true }}
             className="text-center lg:text-left m-0 mt-[20px] text-secondaryText font-fontParagraph"
           >
-            I build end-to-end web products — React/Next frontends, NestJS/Node
-            APIs, and cloud deploys — from Islamabad, Pakistan.
+            I build AI-native web products from zero to production: React and
+            Next.js frontends, Node and NestJS APIs, and cloud deploys. Based in
+            Islamabad, Pakistan.
           </motion.p>
           <ButtonLink
-            content="Get In Touch!"
+            content="Get In Touch"
             url="/#contact"
             classNameBox="mt-[50px]"
             classNameBtn="px-[1.75rem] py-[1rem] text-[14px] tracking-wide"
