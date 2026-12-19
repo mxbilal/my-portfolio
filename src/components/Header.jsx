@@ -8,15 +8,12 @@ import Logo from "../assets/logo.png";
 import { navLinks, resumeUrl } from "../utilities/constants";
 
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const mainBoxStyle = "flex items-center fixed top-0 w-full bg-mainBg";
   const olStyle = "flex justify-between items-center p-0 m-0 list-none";
-
-  const toTop = () => {
-    window.scrollTo({ top: (0, 0), behavior: "smooth" });
-  };
 
   return (
     <>
@@ -31,13 +28,14 @@ const Header = () => {
             viewport={{ once: true }}
             whileInView={{ opacity: 1, y: 0 }}
             className="w-14 cursor-pointer transition-all hover:-translate-x-[4px] hover:-translate-y-[4px]"
-            onClick={toTop}
           >
-            <img
-              src={Logo}
-              alt="Muhammad Bilal logo"
-              className="w-full h-full transition-all hover:drop-shadow-buttonShadow"
-            />
+            <Link to="/" aria-label="Home">
+              <img
+                src={Logo}
+                alt="Muhammad Bilal logo"
+                className="w-full h-full transition-all hover:drop-shadow-buttonShadow"
+              />
+            </Link>
           </motion.div>
           <div className="hidden items-center md:flex">
             <ol className={olStyle}>
@@ -54,12 +52,12 @@ const Header = () => {
                     <span className="text-themeBlue mr-1 text-[12px]">
                       0{idx + 1}.
                     </span>
-                    <a
-                      href={url}
+                    <Link
+                      to={url}
                       className="hover:text-themeBlue transition-all duration-200 text-[14px]"
                     >
                       {name}
-                    </a>
+                    </Link>
                   </motion.li>
                 ))}
             </ol>
@@ -112,12 +110,12 @@ const Header = () => {
                   <span className="text-themeBlue text-base mr-1">
                     0{idx + 1}.
                   </span>
-                  <a
-                    href={url}
+                  <Link
+                    to={url}
                     className="hover:text-themeBlue transition-all duration-200"
                   >
                     {name}
-                  </a>
+                  </Link>
                 </motion.li>
               ))}
           </ol>

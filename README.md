@@ -13,4 +13,7 @@ npm run dev
 
 ## Editing content
 
-All text lives in `src/utilities/constants.jsx`: experience, projects, skills and links. The resume served by the site is `public/Muhammad_Bilal_Full_Stack.pdf`, and the link preview image is `public/og.png`.
+Experience, skills and links live in `src/utilities/constants.jsx`.
+
+Projects and open source contributions live in `src/data/projects.js`. Add a project there and it appears on `/projects` with its own page at `/<slug>`; add its screenshots to `src/data/projectImages.js`.
+The resume served by the site is `public/Muhammad_Bilal_Full_Stack.pdf`, and the link preview image is `public/og.png`.

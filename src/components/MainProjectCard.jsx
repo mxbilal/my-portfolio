@@ -1,15 +1,16 @@
 import { FiExternalLink, FiGithub } from "react-icons/fi";
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 
 const MainProjectCard = ({
-  project: { title, description, tags, demo, github, image, images },
+  project: { slug, title, description, tags, demo, github, images = [] },
   idx,
   length,
 }) => {
   const hasDemo = Boolean(demo);
   const hasGithub = Boolean(github);
-  const slides = images?.length ? images : image ? [image] : [];
+  const slides = images;
 
   return (
     <motion.li
@@ -36,13 +37,7 @@ const MainProjectCard = ({
         </p>
 
         <h3 className="text-primaryText font-bold leading-[1.1] text-sectionHeading transition-all duration-200 hover:text-themeBlue font-fontHeading md:mb-[20px]">
-          {hasDemo ? (
-            <a href={demo} target="_blank" rel="noopener noreferrer">
-              {title}
-            </a>
-          ) : (
-            title
-          )}
+          <Link to={`/${slug}`}>{title}</Link>
         </h3>
 
         <div className="shadow-none md:shadow-aboutShadow transition-all duration-200 relative z-[2] py-[20px] md:p-[25px] rounded text-secondaryText text-base bg-transparent md:bg-[#141416] font-fontParagraph md:hover:shadow-bigShadow">
@@ -106,20 +101,9 @@ const MainProjectCard = ({
           gridArea: "1 / 6 / -1 / -1",
         }}
       >
-        {hasDemo ? (
-          <a
-            href={demo}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="h-full block"
-          >
-            <ProjectThumb title={title} slides={slides} />
-          </a>
-        ) : (
-          <div className="h-full">
-            <ProjectThumb title={title} slides={slides} />
-          </div>
-        )}
+        <Link to={`/${slug}`} className="h-full block" aria-label={title}>
+          <ProjectThumb title={title} slides={slides} />
+        </Link>
       </div>
     </motion.li>
   );

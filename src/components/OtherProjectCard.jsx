@@ -1,13 +1,13 @@
 import { CiFolderOn } from "react-icons/ci";
 import { FiExternalLink, FiGithub } from "react-icons/fi";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 const OtherProjectCard = ({
-  project: { title, description, tags, github, demo },
+  project: { slug, title, description, tags, github, demo },
 }) => {
   const hasDemo = Boolean(demo);
   const hasGithub = Boolean(github);
-  const primaryLink = demo || github || undefined;
 
   return (
     <motion.li
@@ -50,14 +50,10 @@ const OtherProjectCard = ({
           </div>
 
           <h3 className="mb-[10px] text-primaryText transition-all duration-500 group-hover:text-themeBlue text-xl font-bold leading-[1.1] font-fontHeading">
-            {primaryLink ? (
-              <a href={primaryLink} target="_blank" rel="noopener noreferrer">
-                <div className="block absolute z-0 w-full h-full top-0 left-0"></div>
-                {title}
-              </a>
-            ) : (
-              title
-            )}
+            <Link to={`/${slug}`}>
+              <div className="block absolute z-0 w-full h-full top-0 left-0"></div>
+              {title}
+            </Link>
           </h3>
           <div className="text-secondaryText text-[14px] font-semibold font-fontParagraph">
             <p>{description}</p>

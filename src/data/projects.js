@@ -1,0 +1,243 @@
+// Every project on the site. Plain data with no imports, because vite.config.js reads it too
+// (to give each page its own link preview). Pictures are matched by slug in projectImages.js.
+//
+// A project shows on /projects and gets its own page at /<slug>. `featured` puts it on the home page.
+
+export const projects = [
+  {
+    slug: "manzar",
+    title: "Manzar",
+    group: "own",
+    featured: true,
+    accent: "#F5A83B",
+    tagline: "Record your screen with yourself in the corner",
+    description:
+      "A free, open source screen recorder for Mac and Windows. Your camera sits in a live circle you can drag to any corner, and lands in the same corner of the finished video.",
+    tags: ["Electron", "React", "TypeScript", "Rust", "Swift", "C++"],
+    github: "https://github.com/mxbilal/manzar",
+    download: "https://github.com/mxbilal/manzar/releases/latest",
+    facts: [
+      { label: "Runs on", value: "Mac and Windows" },
+      { label: "Price", value: "Free, no account" },
+      { label: "Licence", value: "MIT, open source" },
+      { label: "Your recordings", value: "Stay on your computer" },
+    ],
+    sections: [
+      {
+        title: "From recording to finished video",
+        image: "editor",
+        imageAlt:
+          "The Manzar editor with a recording on a wallpaper, the camera circle in the corner and the timeline below",
+        items: [
+          {
+            title: "Record",
+            text: "One window or the whole screen, with your microphone, the computer’s sound and your camera.",
+          },
+          {
+            title: "Make it look good",
+            text: "A wallpaper, rounded corners and a shadow are there from the start. Zooms follow your clicks.",
+          },
+          {
+            title: "Cut it down",
+            text: "Trim, speed up, add text and arrows. Captions are written on your own computer, and deleting words cuts the video.",
+          },
+          {
+            title: "Export",
+            text: "MP4 or GIF, in wide, square and vertical shapes, with no watermark.",
+          },
+        ],
+      },
+      {
+        title: "Edit by asking",
+        text: "Add your own AI key, Claude for example, and tell the editor what to change. Manzar also runs an MCP server, so tools like Claude Code can open a project, edit it and export it. Both are off until you turn them on.",
+      },
+      {
+        title: "What I built, and what I built on",
+        text: "Manzar starts from OpenScreen 2.5.0, an MIT-licensed recorder by Siddharth Vaddem, Etienne Lescot and contributors. The recording engine, the editor, the exporter and the AI tools are their work. I added the live camera circle, a new look across every window, and Mac and Windows builds, and I removed usage tracking. I built it with Claude Code.",
+        link: {
+          label: "See OpenScreen",
+          url: "https://github.com/getopenscreen/openscreen",
+        },
+      },
+      {
+        title: "What comes next",
+        text: "Live streaming, sharing a recording by link, and signed installers that open without a warning.",
+      },
+    ],
+  },
+  {
+    slug: "traderos",
+    title: "TraderOS",
+    group: "work",
+    featured: true,
+    tagline: "An AI workspace for traders",
+    description:
+      "An AI trading workspace for chat-driven research, market intelligence, backtesting and a trade journal. I owned frontend delivery and worked with the backend team on NestJS, Supabase and Stripe billing.",
+    tags: ["React", "TypeScript", "RTK Query", "Tailwind", "NestJS", "Supabase"],
+    demo: "https://beta.traderos.ai",
+    facts: [
+      { label: "My role", value: "Software engineer, contract" },
+      { label: "When", value: "Jan 2025 – Dec 2026" },
+    ],
+    sections: [
+      {
+        title: "What I did",
+        items: [
+          {
+            title: "Frontend",
+            text: "Strategy builder, backtest and agent harness, trade journal and market intelligence dashboards, in React, TypeScript, RTK Query and Tailwind.",
+          },
+          {
+            title: "Across the stack",
+            text: "NestJS API endpoints and the Supabase and PostgreSQL data layer, with the backend team.",
+          },
+          {
+            title: "Live data and billing",
+            text: "Real-time market data from Polygon.io and Databento over WebSockets, and Stripe subscriptions with role-based access.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "lyca",
+    title: "LYCA Audit Tool",
+    group: "work",
+    featured: true,
+    tagline: "Audit software for enterprises",
+    description:
+      "Enterprise audit software for onboarding clients, running audits and assigning auditors. NestJS APIs with a multi-tenant service layer, and a React and RTK Query frontend.",
+    tags: ["TypeScript", "React", "NestJS", "MongoDB", "Redux", "RTK Query"],
+    demo: "https://devapp-sso.lyca.sa/",
+    facts: [{ label: "My role", value: "Full stack developer" }],
+  },
+  {
+    slug: "plexaar",
+    title: "Plexaar CRM & Expert Services",
+    group: "work",
+    featured: true,
+    tagline: "A CRM with calling built in",
+    description:
+      "A CRM with VoIP built in. Businesses sign up, manage clients and staff, book meetings and run expert service flows. I built the booking APIs, staff management and a Storybook component library.",
+    tags: ["React", "MUI", "Storybook", "Node.js", "MongoDB", "Redux"],
+    demo: "https://plexaar.com/",
+    facts: [{ label: "My role", value: "Full stack developer" }],
+  },
+  {
+    slug: "eventooz",
+    title: "Eventooz",
+    group: "work",
+    featured: true,
+    tagline: "Event discovery and tickets for India",
+    description:
+      "Event discovery and ticketing for India, with registrations, Razorpay checkout, QR passes and organizer check-in. I built the attendee and organizer web app, the NestJS API and the AWS deployment.",
+    tags: ["Next.js", "TypeScript", "NestJS", "Supabase", "Razorpay", "AWS"],
+    demo: "https://eventooz.com",
+    facts: [{ label: "My role", value: "Web app, API and deployment" }],
+  },
+  {
+    slug: "recover",
+    title: "Recover",
+    group: "own",
+    tagline: "Get deleted files back on Windows",
+    description:
+      "A free, open source data recovery tool for Windows. It finds deleted files on USB drives, memory cards and hard disks, and never writes to the drive it reads from.",
+    tags: ["Rust", "NTFS", "FAT32", "exFAT"],
+    github: "https://github.com/mxbilal/recover",
+    facts: [
+      { label: "Runs on", value: "Windows" },
+      { label: "Status", value: "Command line today, desktop app next" },
+      { label: "Licence", value: "MIT, open source" },
+    ],
+    commands: [
+      ["recover list", "see the drives"],
+      ["recover image --device 2 --out usb.img", "copy the drive first"],
+      ["recover files usb.img", "find deleted files"],
+      ["recover restore usb.img --to D:\\rescued --all-deleted", "bring them back"],
+    ],
+    sections: [
+      {
+        title: "Careful with your data",
+        items: [
+          {
+            title: "Read-only, always",
+            text: "The code has no way to open the damaged drive for writing.",
+          },
+          {
+            title: "Copy first",
+            text: "It copies the drive, skipping bad parts and picking up where it stopped, then works on the copy.",
+          },
+          {
+            title: "Honest results",
+            text: "Every file comes back marked valid, suspect or corrupt, instead of pretending it all worked.",
+          },
+          {
+            title: "Formatted drives too",
+            text: "When the file list is gone, it looks for 27 file types by their contents.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "haq",
+    title: "Haq",
+    group: "own",
+    tagline: "Pakistan’s Constitution, searchable",
+    description:
+      "A source-first explorer for Pakistan's Constitution. Browse and search articles in English and Urdu, and ask questions that come back with cited answers. Next.js frontend with a NestJS and Supabase API.",
+    tags: ["Next.js", "NestJS", "Supabase", "TypeScript", "Tailwind"],
+    demo: "https://haq-apna.vercel.app/",
+  },
+  {
+    slug: "github-profile-previewer",
+    title: "Github Profile Previewer",
+    group: "own",
+    tagline: "Look up anyone on GitHub",
+    description:
+      "Looks up any GitHub user through the GitHub API and shows their profile and repositories in a clean layout. Built with HTML, CSS and JavaScript.",
+    tags: ["HTML", "CSS", "JavaScript", "Github API"],
+    github: "https://github.com/mxbilal/github-profile-search",
+    demo: "https://github-profile-search-eight.vercel.app/",
+  },
+];
+
+// Pull requests to other people's projects. Keep `status` true: "In review" until it is merged.
+export const contributions = [
+  {
+    project: "Excalidraw",
+    title: "Show a touch-specific hint when drawing multi-point lines on a phone",
+    status: "In review",
+    url: "https://github.com/excalidraw/excalidraw/pull/12591",
+  },
+  {
+    project: "Cal.com (cal.diy)",
+    title: "Expire private booking links at the end of the day in the host’s timezone",
+    status: "In review",
+    url: "https://github.com/calcom/cal.diy/pull/30677",
+  },
+  {
+    project: "Cal.com (cal.diy)",
+    title: "Make the booking page’s duration picker work from the keyboard",
+    status: "In review",
+    url: "https://github.com/calcom/cal.diy/pull/30676",
+  },
+];
+
+export const findProject = (slug) => projects.find((project) => project.slug === slug);
+
+/** Title, description and preview picture of every page except the home page. */
+export const pageMeta = [
+  {
+    path: "/projects",
+    title: "Projects | Muhammad Bilal",
+    description:
+      "Apps Muhammad Bilal has made, products he has worked on, and his open source contributions.",
+  },
+  ...projects.map(({ slug, title, tagline, description }) => ({
+    path: `/${slug}`,
+    title: `${title}: ${tagline} | Muhammad Bilal`,
+    description,
+    image: slug === "manzar" ? "/og-manzar.png" : undefined,
+  })),
+];

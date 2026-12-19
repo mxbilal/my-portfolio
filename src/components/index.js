@@ -7,3 +7,8 @@ export { default as Contact } from "./sections/Contact";
 export { default as Footer } from "./Footer";
 export { default as SocialLinks } from "./SocialLinks";
 export { default as ButtonLink } from "./shared/ButtonLink";
+export { default as Layout } from "./Layout";
+export { default as CameraDemo } from "./project/CameraDemo";
+export { default as Commands } from "./project/Commands";
+export { default as Contributions } from "./project/Contributions";
+export { default as ProjectCard } from "./project/ProjectCard";

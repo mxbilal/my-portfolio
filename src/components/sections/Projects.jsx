@@ -1,7 +1,16 @@
 import MainProjectCard from "../MainProjectCard";
 import OtherProjectCard from "../OtherProjectCard";
-import { mainProjects, otherProjects } from "../../utilities/constants";
+import Contributions from "../project/Contributions";
+import { projects } from "../../data/projects";
+import { projectImages } from "../../data/projectImages";
 import { motion } from "framer-motion";
+import { FiArrowRight } from "react-icons/fi";
+import { Link } from "react-router-dom";
+
+const mainProjects = projects
+  .filter((project) => project.featured)
+  .map((project) => ({ ...project, images: projectImages[project.slug] }));
+const otherProjects = projects.filter((project) => !project.featured);
 
 const Projects = () => {
   return (
@@ -53,6 +62,21 @@ const Projects = () => {
               <OtherProjectCard project={project} key={idx} />
             ))}
         </ul>
+
+        <div className="mt-[90px] w-full">
+          <h2 className="text-sectionHeading m-0 mb-[30px] font-bold text-primaryText leading-[1.1]">
+            Open Source Contributions
+          </h2>
+          <Contributions />
+        </div>
+
+        <Link
+          to="/projects"
+          className="mt-[50px] inline-flex items-center gap-3 font-mono text-[14px] text-themeBlue border border-themeBlue rounded-[4px] py-[14px] px-6 transition-colors duration-200 hover:bg-themeBlue/10"
+        >
+          See all projects
+          <FiArrowRight aria-hidden="true" />
+        </Link>
       </motion.section>
     </>
   );

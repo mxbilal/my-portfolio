@@ -1,15 +1,5 @@
 import { LuLinkedin, LuGithub } from "react-icons/lu";
 import { SiCodewars } from "react-icons/si";
-import lyca1 from "../assets/lyca1.webp";
-import lyca2 from "../assets/lyca2.webp";
-import lyca3 from "../assets/lyca3.webp";
-import lycaEngagement from "../assets/engagement.webp";
-import plexaar from "../assets/plex.webp";
-import traderos1 from "../assets/traderos1.webp";
-import traderos2 from "../assets/traderos2.webp";
-import traderos3 from "../assets/traderos3.webp";
-import traderos4 from "../assets/traderos4.webp";
-import eventooz from "../assets/eventooz.webp";
 
 export const navLinks = [
   {
@@ -25,7 +15,7 @@ export const navLinks = [
     name: "Experience",
   },
   {
-    url: "/#projects",
+    url: "/projects",
     name: "Projects",
   },
   {
@@ -121,63 +111,5 @@ export const education = {
   location: "Islamabad, Pakistan",
   period: "Sep 2017 – Jul 2021",
 };
-
-export const mainProjects = [
-  {
-    title: "TraderOS",
-    description:
-      "An AI trading workspace for chat-driven research, market intelligence, backtesting and a trade journal. I owned frontend delivery and worked with the backend team on NestJS, Supabase and Stripe billing.",
-    tags: ["React", "TypeScript", "RTK Query", "Tailwind", "NestJS", "Supabase"],
-    github: "",
-    demo: "https://beta.traderos.ai",
-    images: [traderos1, traderos2, traderos3, traderos4],
-  },
-  {
-    title: "LYCA Audit Tool",
-    description:
-      "Enterprise audit software for onboarding clients, running audits and assigning auditors. NestJS APIs with a multi-tenant service layer, and a React and RTK Query frontend.",
-    tags: ["TypeScript", "React", "NestJS", "MongoDB", "Redux", "RTK Query"],
-    github: "",
-    demo: "https://devapp-sso.lyca.sa/",
-    images: [lyca1, lyca2, lyca3, lycaEngagement],
-  },
-  {
-    title: "Plexaar CRM & Expert Services",
-    description:
-      "A CRM with VoIP built in. Businesses sign up, manage clients and staff, book meetings and run expert service flows. I built the booking APIs, staff management and a Storybook component library.",
-    tags: ["React", "MUI", "Storybook", "Node.js", "MongoDB", "Redux"],
-    github: "",
-    demo: "https://plexaar.com/",
-    images: [plexaar],
-  },
-  {
-    title: "Eventooz",
-    description:
-      "Event discovery and ticketing for India, with registrations, Razorpay checkout, QR passes and organizer check-in. I built the attendee and organizer web app, the NestJS API and the AWS deployment.",
-    tags: ["Next.js", "TypeScript", "NestJS", "Supabase", "Razorpay", "AWS"],
-    github: "",
-    demo: "https://eventooz.com",
-    images: [eventooz],
-  },
-];
-
-export const otherProjects = [
-  {
-    title: "Haq",
-    description:
-      "A source-first explorer for Pakistan's Constitution. Browse and search articles in English and Urdu, and ask questions that come back with cited answers. Next.js frontend with a NestJS and Supabase API.",
-    tags: ["Next.js", "NestJS", "Supabase", "TypeScript", "Tailwind"],
-    github: "",
-    demo: "https://haq-apna.vercel.app/",
-  },
-  {
-    title: "Github Profile Previewer",
-    description:
-      "Looks up any GitHub user through the GitHub API and shows their profile and repositories in a clean layout. Built with HTML, CSS and JavaScript.",
-    tags: ["HTML", "CSS", "JavaScript", "Github API"],
-    github: "https://github.com/mxbilal/github-profile-search",
-    demo: "https://github-profile-search-eight.vercel.app/",
-  },
-];
 
 export const resumeUrl = "/Muhammad_Bilal_Full_Stack.pdf";
