@@ -180,6 +180,55 @@ export const projects = [
     ],
   },
   {
+    slug: "heic-viewer",
+    title: "HEIC Viewer",
+    group: "own",
+    accent: "#F5A83A",
+    tagline: "Open iPhone photos on a Windows PC",
+    description:
+      "A free, open source app that opens iPhone HEIC photos and HEVC videos on Windows, and saves them as JPG or MP4. Nothing is uploaded: every file stays on the computer.",
+    tags: ["Electron", "React", "TypeScript", "WebAssembly", "FFmpeg"],
+    github: "https://github.com/mxbilal/heic-viewer",
+    download: "https://github.com/mxbilal/heic-viewer/releases/latest",
+    facts: [
+      { label: "Runs on", value: "Windows" },
+      { label: "Price", value: "Free, no account" },
+      { label: "Licence", value: "MIT, open source" },
+      { label: "Your photos", value: "Stay on your computer" },
+    ],
+    sections: [
+      {
+        title: "From iPhone to PC",
+        items: [
+          {
+            title: "Open",
+            text: "Drop photos, videos or a whole folder on the window. HEIC, HEIF, JPG, PNG, MOV and MP4 all open.",
+          },
+          {
+            title: "Look closer",
+            text: "Zoom with the wheel or a double click, drag to move around, and use the arrow keys to go through the folder.",
+          },
+          {
+            title: "Play iPhone video",
+            text: "When the PC cannot play the iPhone’s video format, the video is converted once and kept, so it opens at once the next time.",
+          },
+          {
+            title: "Save",
+            text: "One photo as JPG, every photo in the folder at once, or a video as MP4.",
+          },
+        ],
+      },
+      {
+        title: "How it works",
+        text: "Photos are decoded by libheif compiled to WebAssembly, in helper processes, so the window stays quick while a folder loads. Videos go through a bundled FFmpeg. Windows needs no extra codecs installed.",
+      },
+      {
+        title: "Installing it",
+        text: "Download the installer, or the portable version that runs without installing. The app is not signed yet, so Windows shows a warning the first time: choose More info, then Run anyway.",
+      },
+    ],
+  },
+  {
     slug: "haq",
     title: "Haq",
     group: "own",

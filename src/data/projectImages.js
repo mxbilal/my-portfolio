@@ -1,6 +1,9 @@
 import manzarCover from "../assets/projects/manzar-cover.webp";
 import manzarVideo from "../assets/projects/manzar-video.webp";
 import manzarEditor from "../assets/projects/manzar-editor.webp";
+import heicViewerGallery from "../assets/projects/heic-viewer-gallery.webp";
+import heicViewerPhoto from "../assets/projects/heic-viewer-photo.webp";
+import heicViewerStart from "../assets/projects/heic-viewer-start.webp";
 import haq from "../assets/projects/haq.webp";
 import githubPreviewer from "../assets/projects/github-profile-previewer.webp";
 import traderos1 from "../assets/traderos1.webp";
@@ -21,6 +24,7 @@ export const projectImages = {
   lyca: [lyca1, lyca2, lyca3, lycaEngagement],
   plexaar: [plexaar],
   eventooz: [eventooz],
+  "heic-viewer": [heicViewerGallery, heicViewerPhoto, heicViewerStart],
   haq: [haq],
   "github-profile-previewer": [githubPreviewer],
 };
