@@ -4,6 +4,8 @@ import manzarEditor from "../assets/projects/manzar-editor.webp";
 import heicViewerGallery from "../assets/projects/heic-viewer-gallery.webp";
 import heicViewerPhoto from "../assets/projects/heic-viewer-photo.webp";
 import heicViewerStart from "../assets/projects/heic-viewer-start.webp";
+import fenceScreens from "../assets/projects/fence-screens.webp";
+import nabzScreens from "../assets/projects/nabz-screens.webp";
 import haq from "../assets/projects/haq.webp";
 import githubPreviewer from "../assets/projects/github-profile-previewer.webp";
 import traderos1 from "../assets/traderos1.webp";
@@ -25,6 +27,8 @@ export const projectImages = {
   plexaar: [plexaar],
   eventooz: [eventooz],
   "heic-viewer": [heicViewerGallery, heicViewerPhoto, heicViewerStart],
+  fence: [fenceScreens],
+  nabz: [nabzScreens],
   haq: [haq],
   "github-profile-previewer": [githubPreviewer],
 };

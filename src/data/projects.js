@@ -229,6 +229,110 @@ export const projects = [
     ],
   },
   {
+    slug: "fence",
+    title: "Fence",
+    group: "own",
+    accent: "#B9C4F0",
+    tagline: "Choose which apps can use the internet",
+    description:
+      "A free Android firewall. Switch the internet off for any app, on Wi-Fi, mobile data or both, and see how often it still tries to connect. No root, no ads, no account.",
+    tags: ["Android", "Kotlin", "Jetpack Compose", "VpnService", "Room"],
+    download: "https://github.com/mxbilal/fence/releases/latest",
+    facts: [
+      { label: "Runs on", value: "Android 8 or newer" },
+      { label: "Price", value: "Free, no account" },
+      { label: "Needs root", value: "No" },
+      { label: "Status", value: "Early version" },
+    ],
+    sections: [
+      {
+        title: "What it does",
+        items: [
+          {
+            title: "Block apps",
+            text: "One switch per app, with Wi-Fi and mobile data set separately if you like.",
+          },
+          {
+            title: "Change with the day",
+            text: "Keep different rules for work, night or focus, and let a schedule switch between them.",
+          },
+          {
+            title: "See who keeps trying",
+            text: "Fence counts every blocked attempt, including the ones made while the screen is off.",
+          },
+          {
+            title: "Turn away ads",
+            text: "Points the phone at a DNS server that refuses ad and tracker addresses. It cannot remove ads inside YouTube or Instagram.",
+          },
+          {
+            title: "Follow your spending",
+            text: "Turns transaction SMS from Pakistani banks and wallets into a monthly list, on the phone.",
+          },
+          {
+            title: "Share over Wi-Fi",
+            text: "Pass text and files between the phone and any browser on the same network. There is no password, so it is for home use.",
+          },
+        ],
+      },
+      {
+        title: "How it works",
+        text: "Android lets an app offer a VPN and choose which apps go through it. Fence sends only the blocked apps into a tunnel that leads nowhere. Every other app connects as usual and never touches it. Android allows one VPN at a time, so Fence cannot run next to another.",
+      },
+      {
+        title: "Installing it",
+        text: "Download the APK on your phone and open it. Fence is not on the Play Store, so Android asks you to allow the install and may show a warning.",
+        link: { label: "Read the full guide", url: "https://github.com/mxbilal/fence#readme" },
+      },
+    ],
+  },
+  {
+    slug: "nabz",
+    title: "Nabz",
+    group: "own",
+    accent: "#7FD4AE",
+    tagline: "See what your apps are really doing",
+    description:
+      "A free Android app that shows what every app on the phone gets up to: screen time, battery, data, and use of the camera, microphone and location. It has no internet permission, so it cannot send any of it away.",
+    tags: ["Android", "Kotlin", "Jetpack Compose", "Shizuku", "Room"],
+    download: "https://github.com/mxbilal/nabz/releases/latest",
+    facts: [
+      { label: "Runs on", value: "Android 12 or newer" },
+      { label: "Price", value: "Free, no account" },
+      { label: "Your data", value: "Stays on your phone" },
+      { label: "Status", value: "Early version" },
+    ],
+    sections: [
+      {
+        title: "Five screens",
+        items: [
+          { title: "Today", text: "Your day as a trace, with unlocks, interruptions and the apps you used most." },
+          {
+            title: "Apps",
+            text: "Every app, sorted by use, battery, data or storage, and who used the camera, microphone or location this week.",
+          },
+          {
+            title: "Inbox",
+            text: "A diary of every notification. When a message is deleted later, its first text stays here. You can lock it with your fingerprint.",
+          },
+          {
+            title: "Signal",
+            text: "Live Wi-Fi and mobile signal, and a map of the strong and weak rooms in your home.",
+          },
+          { title: "Phone", text: "Charging power as it happens, a log of past charges, temperatures and sensors." },
+        ],
+      },
+      {
+        title: "What it needs",
+        text: "Nabz asks for each access when a screen needs it, and works without the ones you refuse. Live memory, battery by app and camera history also need Shizuku, a separate free app that opens Android’s own reports without root.",
+      },
+      {
+        title: "Installing it",
+        text: "Download the APK on your phone and open it. Nabz is not on the Play Store, so Android asks you to allow the install and may show a warning.",
+        link: { label: "Read the full guide", url: "https://github.com/mxbilal/nabz#readme" },
+      },
+    ],
+  },
+  {
     slug: "haq",
     title: "Haq",
     group: "own",
