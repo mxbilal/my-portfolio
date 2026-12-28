@@ -6,6 +6,11 @@ import heicViewerPhoto from "../assets/projects/heic-viewer-photo.webp";
 import heicViewerStart from "../assets/projects/heic-viewer-start.webp";
 import fenceScreens from "../assets/projects/fence-screens.webp";
 import nabzScreens from "../assets/projects/nabz-screens.webp";
+import gitTrackAll from "../assets/projects/git-track-all.webp";
+import gitTrackRelease from "../assets/projects/git-track-release.webp";
+import gitTrackCards from "../assets/projects/git-track-cards.webp";
+import jebRuler from "../assets/projects/jeb-ruler.webp";
+import jebDistances from "../assets/projects/jeb-distances.webp";
 import haq from "../assets/projects/haq.webp";
 import githubPreviewer from "../assets/projects/github-profile-previewer.webp";
 import traderos1 from "../assets/traderos1.webp";
@@ -29,6 +34,8 @@ export const projectImages = {
   "heic-viewer": [heicViewerGallery, heicViewerPhoto, heicViewerStart],
   fence: [fenceScreens],
   nabz: [nabzScreens],
+  "git-track": [gitTrackAll, gitTrackRelease, gitTrackCards],
+  jeb: [jebRuler, jebDistances],
   haq: [haq],
   "github-profile-previewer": [githubPreviewer],
 };

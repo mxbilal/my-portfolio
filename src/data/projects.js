@@ -136,6 +136,92 @@ export const projects = [
     facts: [{ label: "My role", value: "Web app, API and deployment" }],
   },
   {
+    slug: "git-track",
+    title: "Git Track",
+    group: "own",
+    accent: "#FFD02E",
+    tagline: "Know what is waiting for production",
+    description:
+      "A desktop app that shows every project on your computer in one place: what is not pushed, what went quiet, and which features and fixes your users do not have yet. It only reads Git, and never commits, pushes or deploys.",
+    tags: ["Electron", "React", "TypeScript", "Git"],
+    facts: [
+      { label: "Runs on", value: "Mac. Windows is built, not tested yet" },
+      { label: "Your code", value: "Read only, stays on your computer" },
+      { label: "Status", value: "Early version, not released yet" },
+    ],
+    sections: [
+      {
+        title: "What it shows",
+        items: [
+          {
+            title: "Every project at once",
+            text: "Choose one folder and every project inside it appears, with its state, size, language and activity. Filter, sort or search the list.",
+          },
+          {
+            title: "Going to production",
+            text: "Pick your dev, staging and production branches, and see the new features and fixes that are still waiting. One button copies them as release notes.",
+          },
+          {
+            title: "What needs you",
+            text: "Commits that were never pushed, files that were never committed, and projects with no online copy, with a reminder twice a day.",
+          },
+          {
+            title: "Before a release",
+            text: "It points out database changes, new settings and package updates, and hotfixes that never came back to dev.",
+          },
+        ],
+      },
+      {
+        title: "How it works",
+        text: "Git Track reads each project with a short fixed list of Git commands, and none of them can change your work. When only part of dev was released, it compares pull requests, tickets and titles, and marks a change as maybe live instead of guessing. The projects in these pictures are made up.",
+      },
+    ],
+  },
+  {
+    slug: "jeb",
+    title: "Jeb",
+    group: "own",
+    accent: "#EBA43B",
+    tagline: "One Chrome extension instead of six",
+    description:
+      "Jeb is Urdu for pocket. It puts an ad blocker, screenshots, a CSS ruler, a colour picker, screen recording and text from pictures into one Chrome extension. Nothing is uploaded.",
+    tags: ["TypeScript", "Chrome Extension", "Manifest V3", "Tesseract.js"],
+    facts: [
+      { label: "Runs on", value: "Chrome" },
+      { label: "Your data", value: "Stays in your browser" },
+      { label: "Status", value: "Early version, not released yet" },
+    ],
+    sections: [
+      {
+        title: "In the pocket",
+        items: [
+          {
+            title: "CSS ruler",
+            text: "Hover an element to see its size, padding and margin. Select one, hover another, and read the distance between them.",
+          },
+          {
+            title: "Screenshots",
+            text: "The visible part, an area, one element or the full page.",
+          },
+          {
+            title: "Ads and trackers",
+            text: "Blocked by Chrome itself from the EasyList and EasyPrivacy lists, with a switch for each site. Video ads on YouTube are not covered.",
+          },
+          {
+            title: "Text from pictures",
+            text: "Reads English and Urdu on your own computer. Urdu in Nastaliq script is still weak.",
+          },
+          { title: "Colours", text: "Pick any colour on the screen, and find the recent ones again." },
+          { title: "Recording", text: "Record a tab, a window or the whole screen." },
+        ],
+      },
+      {
+        title: "Few permissions",
+        text: "Jeb sees a page only when you click it. Access to all sites is needed for one optional switch, hiding the empty boxes ads leave behind, and it is off until you turn it on. Its own pages carry a rule that makes Chrome refuse uploads.",
+      },
+    ],
+  },
+  {
     slug: "recover",
     title: "Recover",
     group: "own",
