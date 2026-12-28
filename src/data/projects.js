@@ -144,10 +144,12 @@ export const projects = [
     description:
       "A desktop app that shows every project on your computer in one place: what is not pushed, what went quiet, and which features and fixes your users do not have yet. It only reads Git, and never commits, pushes or deploys.",
     tags: ["Electron", "React", "TypeScript", "Git"],
+    github: "https://github.com/mxbilal/git-track",
+    download: "https://github.com/mxbilal/git-track/releases/latest",
     facts: [
-      { label: "Runs on", value: "Mac. Windows is built, not tested yet" },
+      { label: "Runs on", value: "Mac and Windows" },
       { label: "Your code", value: "Read only, stays on your computer" },
-      { label: "Status", value: "Early version, not released yet" },
+      { label: "Status", value: "Early version" },
     ],
     sections: [
       {
@@ -186,10 +188,12 @@ export const projects = [
     description:
       "Jeb is Urdu for pocket. It puts an ad blocker, screenshots, a CSS ruler, a colour picker, screen recording and text from pictures into one Chrome extension. Nothing is uploaded.",
     tags: ["TypeScript", "Chrome Extension", "Manifest V3", "Tesseract.js"],
+    github: "https://github.com/mxbilal/jeb",
+    download: "https://github.com/mxbilal/jeb/releases/latest",
     facts: [
       { label: "Runs on", value: "Chrome" },
       { label: "Your data", value: "Stays in your browser" },
-      { label: "Status", value: "Early version, not released yet" },
+      { label: "Status", value: "Early version" },
     ],
     sections: [
       {
