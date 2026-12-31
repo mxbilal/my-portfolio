@@ -15,7 +15,7 @@ const Contributions = () => (
           <span className="font-fontParagraph text-secondaryText transition-colors duration-200 group-hover:text-primaryText">
             {title}
           </span>
-          <span className="inline-flex items-center gap-2 font-mono text-[13px] text-secondaryText transition-colors duration-200 group-hover:text-themeBlue">
+          <span className="inline-flex items-center gap-2 font-fontParagraph text-[13px] text-secondaryText transition-colors duration-200 group-hover:text-themeBlue">
             {status}
             <FiExternalLink aria-hidden="true" />
           </span>

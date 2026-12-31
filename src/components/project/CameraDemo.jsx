@@ -83,7 +83,7 @@ const CameraDemo = ({ image, alt }) => {
 
   return (
     <figure className="m-0">
-      <div ref={frame} className="relative overflow-hidden rounded-lg aspect-[1598/1080] bg-[#141416]">
+      <div ref={frame} className="relative overflow-hidden rounded-lg aspect-[1598/1080] bg-cardBg">
         <img src={image} alt={alt} className="absolute inset-0 w-full h-full object-cover" draggable="false" />
         <motion.button
           type="button"

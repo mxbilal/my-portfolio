@@ -14,7 +14,7 @@ const About = () => {
     >
       <div className="flex items-center justify-end relative mt-[10px] mb-[40px] mx-0 w-full whitespace-nowrap text-sectionHeading text-primaryText font-bold">
         <div className="hidden md:block w-full md:w-[200px] lg:w-[300px] h-[1px] bg-white/10 relative top-[5px] mr-[20px] "></div>
-        <span className="relative -bottom-1 text-themeBlue font-mono text-smallSize font-semibold mr-[10px]">
+        <span className="relative -bottom-1 text-themeBlue font-fontParagraph text-smallSize font-semibold mr-[10px]">
           02.
         </span>
         <h2 className="text-sectionHeading">About me</h2>

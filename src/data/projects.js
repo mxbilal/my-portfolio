@@ -136,6 +136,51 @@ export const projects = [
     facts: [{ label: "My role", value: "Web app, API and deployment" }],
   },
   {
+    slug: "first-share",
+    title: "First Share",
+    group: "own",
+    accent: "#2F9C8F",
+    tagline: "Learn how shares work before you buy one",
+    description:
+      "A free web app that teaches how shares work in Pakistan. You run a small shop, turn it into a company, sell a part of it on the stock exchange, and then read real companies the same way. In English and Roman Urdu.",
+    tags: ["React", "TypeScript", "Vite", "PWA"],
+    github: "https://github.com/mxbilal/first-share",
+    demo: "https://firstshare-pk.vercel.app",
+    facts: [
+      { label: "Runs on", value: "Any browser, also offline" },
+      { label: "Price", value: "Free, no account" },
+      { label: "Languages", value: "English and Roman Urdu" },
+      { label: "Your progress", value: "Stays in your browser" },
+    ],
+    sections: [
+      {
+        title: "How it teaches",
+        items: [
+          {
+            title: "Lessons you play",
+            text: "Each of the 47 lessons starts with a guess about one small shop. Questions come back a day later, and again after a few more.",
+          },
+          {
+            title: "Real companies",
+            text: "Nine companies from the Pakistan Stock Exchange, read from their own annual reports, with the page each number is printed on.",
+          },
+          {
+            title: "Practice on paper",
+            text: "Write your reason before you buy, then look back after 30 days. No real money is involved.",
+          },
+          {
+            title: "Tools",
+            text: "What a trade costs, the tax on a gain or a dividend, and what saving every month becomes.",
+          },
+        ],
+      },
+      {
+        title: "What it will not do",
+        text: "First Share never tells you what to buy or sell. It has no live prices, places no orders and is connected to no broker.",
+      },
+    ],
+  },
+  {
     slug: "git-track",
     title: "Git Track",
     group: "own",
@@ -325,11 +370,11 @@ export const projects = [
     accent: "#B9C4F0",
     tagline: "Choose which apps can use the internet",
     description:
-      "A free Android firewall. Switch the internet off for any app, on Wi-Fi, mobile data or both, and see how often it still tries to connect. No root, no ads, no account.",
-    tags: ["Android", "Kotlin", "Jetpack Compose", "VpnService", "Room"],
+      "A free Android firewall that also connects your devices. Switch the internet off for any app, and see and use your Mac or Windows laptop from your phone. No root, no ads, no account.",
+    tags: ["Android", "Kotlin", "Jetpack Compose", "Python", "Swift", "C++"],
     download: "https://github.com/mxbilal/fence/releases/latest",
     facts: [
-      { label: "Runs on", value: "Android 8 or newer" },
+      { label: "Runs on", value: "Android 8 or newer, with a Mac and Windows app" },
       { label: "Price", value: "Free, no account" },
       { label: "Needs root", value: "No" },
       { label: "Status", value: "Early version" },
@@ -343,34 +388,34 @@ export const projects = [
             text: "One switch per app, with Wi-Fi and mobile data set separately if you like.",
           },
           {
-            title: "Change with the day",
-            text: "Keep different rules for work, night or focus, and let a schedule switch between them.",
-          },
-          {
-            title: "See who keeps trying",
-            text: "Fence counts every blocked attempt, including the ones made while the screen is off.",
+            title: "See what apps do",
+            text: "Screen time, battery, who used the camera or microphone, and which blocked apps keep trying to connect.",
           },
           {
             title: "Turn away ads",
             text: "Points the phone at a DNS server that refuses ad and tracker addresses. It cannot remove ads inside YouTube or Instagram.",
           },
           {
-            title: "Follow your spending",
-            text: "Turns transaction SMS from Pakistani banks and wallets into a monthly list, on the phone.",
+            title: "Use your laptop from the phone",
+            text: "Its screen as live video with sound, its files and its controls. What the phone may do is switched on at the laptop.",
           },
           {
             title: "Share over Wi-Fi",
-            text: "Pass text and files between the phone and any browser on the same network. There is no password, so it is for home use.",
+            text: "Open the phone’s photos and files in any browser on the same network. You choose what is shared and allow each device yourself.",
+          },
+          {
+            title: "Alerts on another phone",
+            text: "The full version shows the Android phone’s SMS and calls on an iPhone or a second Android. The ones in the picture are made up.",
           },
         ],
       },
       {
-        title: "How it works",
+        title: "How blocking works",
         text: "Android lets an app offer a VPN and choose which apps go through it. Fence sends only the blocked apps into a tunnel that leads nowhere. Every other app connects as usual and never touches it. Android allows one VPN at a time, so Fence cannot run next to another.",
       },
       {
         title: "Installing it",
-        text: "Download the APK on your phone and open it. Fence is not on the Play Store, so Android asks you to allow the install and may show a warning.",
+        text: "Download Fence.apk on your phone and open it. Fence is not on the Play Store, so Android asks you to allow the install and may show a warning. The Mac and Windows apps are on the same download page, and you only need them to reach a laptop.",
         link: { label: "Read the full guide", url: "https://github.com/mxbilal/fence#readme" },
       },
     ],
@@ -410,6 +455,11 @@ export const projects = [
           },
           { title: "Phone", text: "Charging power as it happens, a log of past charges, temperatures and sensors." },
         ],
+      },
+      {
+        title: "Now part of Fence",
+        text: "The most useful parts of Nabz now live in Fence, which is where new work happens. Nabz is still here for anyone who wants an app that has no internet permission at all.",
+        link: { label: "See Fence", url: "https://mxbilal.vercel.app/fence" },
       },
       {
         title: "What it needs",

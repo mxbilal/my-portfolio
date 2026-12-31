@@ -24,7 +24,7 @@ const Projects = () => {
         className="my-[100px] md:my-0 mx-auto py-[100px] md:mx-0"
       >
         <div className="flex items-center justify-start relative mt-[10px] mb-[40px] mx-0 w-full whitespace-nowrap text-sectionHeading text-primaryText font-bold">
-          <span className="relative -bottom-1 text-themeBlue font-mono text-smallSize font-semibold mr-[10px]">
+          <span className="relative -bottom-1 text-themeBlue font-fontParagraph text-smallSize font-semibold mr-[10px]">
             04.
           </span>
           <h2 className="text-sectionHeading">Some Things I’ve Built</h2>
@@ -72,7 +72,7 @@ const Projects = () => {
 
         <Link
           to="/projects"
-          className="mt-[50px] inline-flex items-center gap-3 font-mono text-[14px] text-themeBlue border border-themeBlue rounded-[4px] py-[14px] px-6 transition-colors duration-200 hover:bg-themeBlue/10"
+          className="mt-[50px] inline-flex items-center gap-3 font-fontParagraph text-[14px] text-themeBlue border border-themeBlue rounded-[4px] py-[14px] px-6 transition-colors duration-200 hover:bg-themeBlue/10"
         >
           See all projects
           <FiArrowRight aria-hidden="true" />

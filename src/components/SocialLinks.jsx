@@ -47,7 +47,7 @@ const SocialLinks = () => {
             href="mailto:mxbilal0@gmail.com"
             rel="noopener noreferrer"
             target="_blank"
-            className="font-mono text-sm my-[20px] mx-auto p-[10px] tracking-widest transition hover:-translate-y-[3px] duration-300 text-secondaryText hover:text-themeBlue"
+            className="font-fontParagraph text-sm my-[20px] mx-auto p-[10px] tracking-widest transition hover:-translate-y-[3px] duration-300 text-secondaryText hover:text-themeBlue"
             style={{ writingMode: "vertical-rl" }}
           >
             mxbilal0@gmail.com

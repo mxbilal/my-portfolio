@@ -32,7 +32,7 @@ const MainProjectCard = ({
           gridArea: "1 / 1 / -1 / 7",
         }}
       >
-        <p className="my-[10px] text-themeBlue font-mono text-sm font-semibold tracking-wider">
+        <p className="my-[10px] text-themeBlue font-fontParagraph text-sm font-semibold tracking-wider">
           Featured Project
         </p>
 
@@ -40,7 +40,7 @@ const MainProjectCard = ({
           <Link to={`/${slug}`}>{title}</Link>
         </h3>
 
-        <div className="shadow-none md:shadow-aboutShadow transition-all duration-200 relative z-[2] py-[20px] md:p-[25px] rounded text-secondaryText text-base bg-transparent md:bg-[#141416] font-fontParagraph md:hover:shadow-bigShadow">
+        <div className="shadow-none md:shadow-aboutShadow transition-all duration-200 relative z-[2] py-[20px] md:p-[25px] rounded text-secondaryText text-base bg-transparent md:bg-cardBg font-fontParagraph md:hover:shadow-bigShadow">
           <p>{description}</p>
         </div>
 
@@ -52,7 +52,7 @@ const MainProjectCard = ({
           {tags.map((tag, i) => (
             <li
               key={i}
-              className="font-mono whitespace-nowrap text-sm text-secondaryText mr-[10px] mb-[5px] md:mr-[20px] md:mb-[5px]"
+              className="font-fontParagraph whitespace-nowrap text-sm text-secondaryText mr-[10px] mb-[5px] md:mr-[20px] md:mb-[5px]"
             >
               {tag}
             </li>
@@ -139,7 +139,7 @@ const ProjectThumb = ({ title, slides }) => {
             />
           ))
         ) : (
-          <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-[#1c1c1f] to-themeBlue/40">
+          <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-cardBg to-themeBlue/40">
             <span className="font-fontHeading font-bold text-6xl text-primaryText/90">
               {title.charAt(0)}
             </span>

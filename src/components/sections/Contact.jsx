@@ -11,7 +11,7 @@ const Contact = () => {
       id="contact"
       className="px-0 py-[60px] sm:py-[80px] md:py-[100px] max-w-[600px] text-center mt-[0px] mx-auto mb-[50px] md:mb-[0px]"
     >
-      <h2 className="mx-0 mt-[10px] mb-[20px] w-full leading-[1.1] block text-themeBlue font-mono text-lg tracking-wider">
+      <h2 className="mx-0 mt-[10px] mb-[20px] w-full leading-[1.1] block text-themeBlue font-fontParagraph text-lg tracking-wider">
         <span className="text-base relative bottom-0 -mb-[3px] mr-[5px] sm:mr-[10px] sm:mb-0">
           05.
         </span>
@@ -24,7 +24,7 @@ const Contact = () => {
         I’m open to full stack roles and product collaborations. Whether you
         have a role, a project, or just want to connect, my inbox is open.
         <br />
-        Type <code className="bg-slate-800 px-1 rounded">npx mxbilal0</code> in
+        Type <code className="font-mono bg-cardBg px-1 rounded">npx mxbilal0</code> in
         your terminal with node installed.
       </p>
       <ButtonLink

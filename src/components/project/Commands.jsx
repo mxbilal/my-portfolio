@@ -1,6 +1,6 @@
 /** A command line tool's cover: its real commands, and what each one is for. */
 const Commands = ({ title, commands }) => (
-  <div className="w-full h-full rounded-lg bg-[#141416] border border-white/10 p-5 sm:p-8 flex items-center">
+  <div className="w-full h-full rounded-lg bg-cardBg border border-white/10 p-5 sm:p-8 flex items-center">
     <dl className="m-0 w-full grid gap-4 sm:gap-5" aria-label={`${title} commands`}>
       {commands.map(([command, purpose]) => (
         <div key={command}>

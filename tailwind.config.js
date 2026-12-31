@@ -9,16 +9,18 @@ module.exports = {
         lg: "1080px",
       },
       colors: {
-        mainBg: "#0A0A0B",
+        mainBg: "#0B1424",
+        cardBg: "#121E33",
         primaryText: "#EDEDEF",
         secondaryText: "#9A9AA3",
         themeBlue: "#4CC2DF",
         accentOrange: "#F59E0B",
-        accentInk: "#0A0A0B",
+        accentInk: "#0B1424",
       },
       fontFamily: {
-        fontHeading: "Poppins, sans-serif",
-        fontParagraph: "Mulish, sans-serif",
+        sans: ["Mulish", "system-ui", "sans-serif"],
+        fontHeading: ["Poppins", "system-ui", "sans-serif"],
+        fontParagraph: ["Mulish", "system-ui", "sans-serif"],
       },
       fontSize: {
         textSize: "1.7rem",

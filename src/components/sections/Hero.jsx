@@ -15,7 +15,7 @@ const Hero = () => {
             transition={{ delay: 0.2, duration: 0.5 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-themeBlue text-clamp1 tracking-wider leading-loose font-mono font-normal ml-[2px]  sm:ml-[3px]"
+            className="text-themeBlue text-clamp1 tracking-wider leading-loose font-fontParagraph font-normal ml-[2px]  sm:ml-[3px]"
           >
             Hi, my name is
           </motion.h1>

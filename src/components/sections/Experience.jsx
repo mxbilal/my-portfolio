@@ -16,7 +16,7 @@ const Experience = () => {
       viewport={{ once: true }}
     >
       <div className="flex items-center justify-start relative mt-[10px] mb-[40px] mx-0 w-full whitespace-nowrap text-sectionHeading text-primaryText font-bold">
-        <span className="relative -bottom-1 text-themeBlue font-mono text-smallSize font-semibold mr-[10px]">
+        <span className="relative -bottom-1 text-themeBlue font-fontParagraph text-smallSize font-semibold mr-[10px]">
           03.
         </span>
         <h2 className="text-sectionHeading">Where I’ve Worked</h2>
@@ -37,7 +37,7 @@ const Experience = () => {
               role="tab"
               aria-selected={active === idx}
               onClick={() => setActive(idx)}
-              className={`font-mono text-sm text-left whitespace-nowrap px-5 py-3 border-b-2 sm:border-b-0 sm:border-l-2 transition-all duration-200 ${
+              className={`font-fontParagraph text-sm text-left whitespace-nowrap px-5 py-3 border-b-2 sm:border-b-0 sm:border-l-2 transition-all duration-200 ${
                 active === idx
                   ? "text-themeBlue border-themeBlue bg-themeBlue/10"
                   : "text-secondaryText border-white/10 hover:bg-themeBlue/5 hover:text-themeBlue"
@@ -53,10 +53,10 @@ const Experience = () => {
             {job.role}{" "}
             <span className="text-themeBlue">@ {job.company}</span>
           </h3>
-          <p className="font-mono text-sm text-secondaryText mb-1">
+          <p className="font-fontParagraph text-sm text-secondaryText mb-1">
             {job.period}
           </p>
-          <p className="font-mono text-xs text-secondaryText/80 mb-6">
+          <p className="font-fontParagraph text-xs text-secondaryText/80 mb-6">
             {job.location}
           </p>
           <ul className="list-none p-0 m-0">

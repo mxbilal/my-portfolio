@@ -1,4 +1,19 @@
-@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);@import url(https://fonts.googleapis.com/css?family=Mulish:200,300,regular,500,600,700,800,900,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    @apply font-fontHeading font-semibold;
+  }
+}
+
+html {
+  color-scheme: dark;
+  background: #0B1424;
+}
 
 body {
   cursor: default;
@@ -26,15 +41,11 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0A0A0B;
+  background: #0B1424;
 }
 
 ::-webkit-scrollbar-thumb {
-  border: 3px solid #0A0A0B;
+  border: 3px solid #0B1424;
   border-radius: 10px;
-  background-color: #3A3A40;
+  background-color: #2C405F;
 }
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;

@@ -8,7 +8,7 @@ const ProjectCard = ({ project }) => {
 
   return (
     <li className="group relative flex flex-col">
-      <div className="aspect-[16/10] overflow-hidden rounded-lg bg-[#141416]">
+      <div className="aspect-[16/10] overflow-hidden rounded-lg bg-cardBg">
         {cover ? (
           <img
             src={cover}
@@ -29,7 +29,7 @@ const ProjectCard = ({ project }) => {
         </Link>
       </h3>
       <p className="mt-2 text-secondaryText font-fontParagraph text-base">{description}</p>
-      <p className="mt-3 font-mono text-[13px] leading-6 text-secondaryText">{tags.join(", ")}</p>
+      <p className="mt-3 font-fontParagraph text-[13px] leading-6 text-secondaryText">{tags.join(", ")}</p>
     </li>
   );
 };
