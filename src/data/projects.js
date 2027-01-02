@@ -136,6 +136,50 @@ export const projects = [
     facts: [{ label: "My role", value: "Web app, API and deployment" }],
   },
   {
+    slug: "roots",
+    title: "Roots",
+    group: "own",
+    accent: "#FFC53D",
+    tagline: "Understand the word first",
+    description:
+      "A free study site for students in Pakistan. It explains textbook terms from what the word means, in plain English and Urdu. Then you try it in a lab, and only then read the definition.",
+    tags: ["Next.js", "React", "TypeScript", "Three.js", "KaTeX"],
+    demo: "https://roots-pk.vercel.app",
+    facts: [
+      { label: "For", value: "Class 9 and 10, Federal Board" },
+      { label: "Price", value: "Free, no account" },
+      { label: "Languages", value: "English and Urdu" },
+      { label: "Status", value: "New chapters being added" },
+    ],
+    sections: [
+      {
+        title: "How each concept is taught",
+        items: [
+          {
+            title: "Where the word comes from",
+            text: "Tension is Latin for “to stretch”. Most hard terms are ordinary words from another language, so each page starts there.",
+          },
+          {
+            title: "The question you were shy to ask",
+            text: "If a vector has direction, is my laptop a vector? Common confusions like this one get a direct answer.",
+          },
+          {
+            title: "A lab you control",
+            text: "Change the mass, let go, and watch what happens. The 3D labs run the same equations that are on the page.",
+          },
+          {
+            title: "One dictionary",
+            text: "More than 1,000 concepts from A to Z. Search in English, Urdu or Roman Urdu.",
+          },
+        ],
+      },
+      {
+        title: "What is open now",
+        text: "Class 9 physics, chemistry, mathematics and computer science are complete. The other class 9 subjects and class 10 are opening chapter by chapter, and FSc comes after them. Roots links to the official textbooks and never copies them.",
+      },
+    ],
+  },
+  {
     slug: "first-share",
     title: "First Share",
     group: "own",

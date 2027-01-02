@@ -11,6 +11,9 @@ import gitTrackRelease from "../assets/projects/git-track-release.webp";
 import gitTrackCards from "../assets/projects/git-track-cards.webp";
 import jebRuler from "../assets/projects/jeb-ruler.webp";
 import jebDistances from "../assets/projects/jeb-distances.webp";
+import rootsHome from "../assets/projects/roots-home.webp";
+import rootsLab from "../assets/projects/roots-lab.webp";
+import rootsDictionary from "../assets/projects/roots-dictionary.webp";
 import firstShareShop from "../assets/projects/first-share-shop.webp";
 import firstShareLesson from "../assets/projects/first-share-lesson.webp";
 import firstShareCompanies from "../assets/projects/first-share-companies.webp";
@@ -29,6 +32,7 @@ import eventooz from "../assets/eventooz.webp";
 
 /** Screenshots by project slug; the first is the cover. Recover has none: it shows its commands. */
 export const projectImages = {
+  roots: [rootsHome, rootsLab, rootsDictionary],
   "first-share": [firstShareShop, firstShareLesson, firstShareCompanies],
   manzar: [manzarCover, manzarEditor],
   traderos: [traderos1, traderos2, traderos3, traderos4],
